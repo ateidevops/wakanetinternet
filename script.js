@@ -105,12 +105,12 @@ function animateCounter(el) {
   if (el._animated) return;
   el._animated = true;
   const target = parseInt(el.dataset.target);
-  const suffix = el.dataset.target.includes('%') ? '%' : '';
+  const suffix = el.dataset.suffix || '';
   let current = 0;
   const step = Math.ceil(target / 60);
   const timer = setInterval(() => {
     current = Math.min(current + step, target);
-    el.textContent = current + suffix;
+    el.textContent = current.toLocaleString('en-US') + suffix;
     if (current >= target) clearInterval(timer);
   }, 24);
 }
