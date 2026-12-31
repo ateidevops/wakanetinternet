@@ -3,7 +3,37 @@
   <url>
     <loc>https://wakanetinternet.co.ke/</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/packages</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/hotspot</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/coverage</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/about</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/reviews</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/gallery</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/faq</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://wakanetinternet.co.ke/contact</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
